@@ -1,0 +1,13 @@
+{
+  "name": "dynamodb-streams-processor",
+  "version": "1.0.0",
+  "description": "Lambda function to process DynamoDB Streams",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install && zip -r lambda_function.zip index.js node_modules/",
+    "clean": "rm -rf node_modules lambda_function.zip"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1600.0"
+  }
+}
